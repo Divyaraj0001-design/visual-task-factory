@@ -19,6 +19,8 @@ a = ap.parse_args()
 
 api = HfApi()
 api.create_repo(a.repo_id, repo_type="dataset", private=not a.public, exist_ok=True)
+# create_repo(exist_ok=True) does not change visibility of an existing repo, so set it explicitly
+api.update_repo_settings(repo_id=a.repo_id, repo_type="dataset", private=not a.public)
 api.upload_file(path_or_fileobj=str(ROOT / "docs/DATASET_CARD.md"), path_in_repo="README.md",
                 repo_id=a.repo_id, repo_type="dataset")
 # image paths in the repo are relative to the dataset root: images/<file>.png
