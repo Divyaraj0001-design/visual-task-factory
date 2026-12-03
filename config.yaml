@@ -1,0 +1,135 @@
+# Single source of truth for every setting. Nothing numeric is hard-coded elsewhere.
+paths:
+  data_dir: data
+  images_dir: data/images
+  dataset: data/dataset.jsonl
+  results_dir: results
+  cache_dir: .cache/responses
+
+generation:
+  n_raw: 1200                # raw tasks before gates (>= 1000 required)
+  base_seed: 2026
+  question_types: [argmax, argmin, pairwise, difference, count_rose, biggest_change, threshold_count]
+  preset_weights: {easy: 0.25, medium: 0.30, hard: 0.25, extreme: 0.20}
+  n_control_per_level: 20    # controlled one-knob-at-a-time experiments (0 disables)
+  value_min: 10              # rupees per kg
+  value_max: 95
+  figsize: [8.0, 5.0]        # inches
+  dpi: 100
+  series: ["2025", "2026"]
+  series_colors: ["#2E6FB7", "#E8892B"]   # pure, anti-alias-free fills (CV relies on these)
+  tick_steps: {none: 10, sparse: 20, dense: 5}
+
+# Knob choices per named preset. A knob is sampled uniformly from its list.
+presets:
+  easy:
+    n_categories: [4, 5]
+    show_labels: [true]
+    truncated_axis: [false]
+    tight_values: [false]
+    legend_overlap: [false]
+    rotation: [0]
+    grid: [dense]
+  medium:
+    n_categories: [5, 6, 7]
+    show_labels: [true, false]
+    truncated_axis: [false]
+    tight_values: [false]
+    legend_overlap: [false]
+    rotation: [0, 45]
+    grid: [dense, sparse]
+  hard:
+    n_categories: [6, 7, 8, 9]
+    show_labels: [false]
+    truncated_axis: [true, false]
+    tight_values: [true, false]
+    legend_overlap: [true, false, false]
+    rotation: [45, 90]
+    grid: [sparse, none]
+  extreme:
+    n_categories: [8, 9, 10]
+    show_labels: [false]
+    truncated_axis: [true]
+    tight_values: [true]
+    legend_overlap: [true, true, false]
+    rotation: [45, 90]
+    grid: [none, sparse]
+
+# Baseline + levels for the controlled experiments (one knob changes, rest fixed).
+control:
+  baseline: {n_categories: 6, show_labels: false, truncated_axis: false, tight_values: false,
+             legend_overlap: false, rotation: 0, grid: sparse}
+  levels:
+    show_labels: [true, false]
+    truncated_axis: [false, true]
+    tight_values: [false, true]
+    n_categories: [4, 7, 10]
+    legend_overlap: [false, true]
+    rotation: [0, 45, 90]
+    grid: [none, sparse, dense]
+
+verify:
+  gate1:
+    enabled: true
+    sample_per_family: 40      # blind-test sample size per question type
+    numeric_chance: 0.03       # chance level for free-numeric answers
+    flag_if: wilson_lower_gt_chance   # drop family if Wilson lower bound > chance
+    skip_if_no_keys: true      # if no API keys, gate1 = null (not run) instead of failing
+    model: groq-llama4-scout   # name of an entry in eval.models (Gate 1 blind model)
+  gate2:
+    min_gap: 5.0               # min gap between compared values (units = 1 gridline at dense)
+    threshold_margin: 3.0      # min distance between a value and a threshold
+    min_bar_visible: 3.0       # bar must stick out >= this above the axis floor
+  gate3:
+    tolerance: 1.0             # max |extracted - spec| in value units
+    color_tol: 14              # per-channel RGB tolerance when finding bars
+    strip_frac: 0.5            # central fraction of bar width used for scanning
+    round_to: 1.0              # data are integer Rs/kg: snap extracted values before recomputing the answer
+  audit:
+    n_samples: 120
+    seed: 7
+
+eval:
+  temperature: 0
+  concurrency: 4
+  max_attempts: 6
+  backoff_base_s: 2.0
+  backoff_cap_s: 60.0
+  timeout_s: 90
+  numeric_abs_tol: 1.0         # answer counted correct if |pred - gold| <= this
+  prompt_version: v1
+  models:
+    - name: gemini-flash
+      provider: gemini
+      model: gemini-3.5-flash-lite       # only lite models answered in probe (flash = 503/429)
+      fallback_model: gemini-flash-lite-latest
+      thinking_budget: null              # 3.x models: don't send thinkingBudget
+      rpm: 40
+      enabled: true
+    - name: groq-llama4-scout
+      provider: openai_compat
+      base_url: https://api.groq.com/openai/v1
+      api_key_env: GROQ_API_KEY
+      model: qwen/qwen3.8-27b            # Groq vision model (llama-4-scout returned 404); see console.groq.com/docs/vision
+      max_tokens: 1024                   # reasoning models spend tokens thinking before the answer
+      extra_body: {reasoning_format: hidden}
+      rpm: 4                             # Groq free tier throttles vision hard (~3-4 calls/min seen)
+      enabled: true
+    - name: grok
+      provider: openai_compat
+      base_url: https://api.x.ai/v1
+      api_key_env: XAI_API_KEY
+      model: grok-4                      # must be a VISION-capable Grok; check console.x.ai/models
+      rpm: 30
+      enabled: false                     # xAI Grok: off (no key)
+    - name: extra-openai-compat
+      provider: openai_compat
+      base_url: https://openrouter.ai/api/v1
+      api_key_env: EXTRA_API_KEY
+      model: qwen/qwen2.5-vl-72b-instruct
+      rpm: 20
+      enabled: false
+
+analysis:
+  near_gap: 10.0               # "near-value" failure if top-2 gap <= this
+  gallery_per_category: 4

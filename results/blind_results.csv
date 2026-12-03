@@ -1,0 +1,353 @@
+id,model,served_model,type,preset,answer_type,gold,raw_response,parsed,correct,format_ok,error,latency_s,cached,blind,prompt_version,timestamp
+vtf-3041,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,medium,category,Bajra,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",0.15,0,1,v1,2026-12-02 14:56:17
+vtf-2250,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,medium,category,Tomato,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",2.5,0,1,v1,2026-12-02 14:56:20
+vtf-2873,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,easy,category,Maize,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",4.9,0,1,v1,2026-12-02 14:56:22
+vtf-3097,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,extreme,category,Garlic,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",7.27,0,1,v1,2026-12-02 14:56:24
+vtf-2278,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,hard,category,Wheat,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.56,0,1,v1,2026-12-02 14:56:27
+ctrl-grid-sparse-7,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,ctrl_grid,category,Garlic,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.59,0,1,v1,2026-12-02 14:56:29
+vtf-2075,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,hard,category,Potato,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.59,0,1,v1,2026-12-02 14:56:32
+vtf-2446,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,easy,category,Maize,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.61,0,1,v1,2026-12-02 14:56:34
+vtf-2404,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,hard,category,Soybean,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.61,0,1,v1,2026-12-02 14:56:37
+vtf-2264,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,hard,category,Chana,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.6,0,1,v1,2026-12-02 14:56:39
+vtf-2915,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,hard,category,Rice,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.6,0,1,v1,2026-12-02 14:56:41
+vtf-3027,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,easy,category,Bajra,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.6,0,1,v1,2026-12-02 14:56:44
+vtf-2117,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,medium,category,Onion,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.61,0,1,v1,2026-12-02 14:56:46
+vtf-2397,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,medium,category,Groundnut,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.61,0,1,v1,2026-12-02 14:56:49
+vtf-2222,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,medium,category,Garlic,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.61,0,1,v1,2026-12-02 14:56:51
+vtf-2579,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,easy,category,Soybean,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.61,0,1,v1,2026-12-02 14:56:53
+ctrl-truncated_axis-false-7,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,ctrl_truncated_axis,category,Garlic,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.59,0,1,v1,2026-12-02 14:56:56
+vtf-2425,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,extreme,category,Wheat,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.58,0,1,v1,2026-12-02 14:56:58
+ctrl-rotation-90-14,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,ctrl_rotation,category,Turmeric,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.6,0,1,v1,2026-12-02 14:57:01
+vtf-2103,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,extreme,category,Wheat,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.6,0,1,v1,2026-12-02 14:57:03
+vtf-3209,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,medium,category,Maize,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.6,0,1,v1,2026-12-02 14:57:05
+vtf-2859,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,medium,category,Soybean,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.59,0,1,v1,2026-12-02 14:57:08
+ctrl-n_categories-4-7,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,ctrl_n_categories,category,Groundnut,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.58,0,1,v1,2026-12-02 14:57:10
+vtf-2642,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,medium,category,Groundnut,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.58,0,1,v1,2026-12-02 14:57:12
+vtf-2985,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,easy,category,Bajra,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.61,0,1,v1,2026-12-02 14:57:15
+vtf-2054,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,medium,category,Potato,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.61,0,1,v1,2026-12-02 14:57:17
+vtf-2509,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,medium,category,Bajra,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.61,0,1,v1,2026-12-02 14:57:20
+vtf-2782,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,hard,category,Wheat,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.62,0,1,v1,2026-12-02 14:57:22
+vtf-2628,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,easy,category,Potato,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.58,0,1,v1,2026-12-02 14:57:24
+ctrl-rotation-90-7,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,ctrl_rotation,category,Garlic,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.6,0,1,v1,2026-12-02 14:57:27
+vtf-2131,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,easy,category,Wheat,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.61,0,1,v1,2026-12-02 14:57:29
+vtf-3006,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,easy,category,Soybean,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.59,0,1,v1,2026-12-02 14:57:32
+vtf-2831,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,hard,category,Maize,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.6,0,1,v1,2026-12-02 14:57:34
+ctrl-legend_overlap-true-7,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,ctrl_legend_overlap,category,Garlic,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.6,0,1,v1,2026-12-02 14:57:37
+vtf-2747,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,medium,category,Mustard,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.6,0,1,v1,2026-12-02 14:57:39
+vtf-2180,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,easy,category,Groundnut,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.59,0,1,v1,2026-12-02 14:57:41
+vtf-2390,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,medium,category,Turmeric,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.61,0,1,v1,2026-12-02 14:57:44
+vtf-2551,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,hard,category,Soybean,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.6,0,1,v1,2026-12-02 14:57:46
+vtf-2852,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,hard,category,Rice,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.6,0,1,v1,2026-12-02 14:57:49
+vtf-3076,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmax,hard,category,Potato,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.6,0,1,v1,2026-12-02 14:57:51
+vtf-2895,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmin,extreme,category,Rice,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.6,0,1,v1,2026-12-02 14:57:53
+vtf-2524,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmin,hard,category,Rice,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.6,0,1,v1,2026-12-02 14:57:56
+vtf-2237,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmin,hard,category,Onion,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.59,0,1,v1,2026-12-02 14:57:58
+vtf-3056,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmin,easy,category,Maize,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.61,0,1,v1,2026-12-02 14:58:01
+vtf-2916,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmin,hard,category,Bajra,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.59,0,1,v1,2026-12-02 14:58:03
+vtf-3154,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmin,medium,category,Wheat,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.59,0,1,v1,2026-12-02 14:58:05
+vtf-2370,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmin,medium,category,Soybean,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.61,0,1,v1,2026-12-02 14:58:08
+ctrl-rotation-0-8,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmin,ctrl_rotation,category,Rice,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.61,0,1,v1,2026-12-02 14:58:10
+ctrl-grid-none-8,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmin,ctrl_grid,category,Rice,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.61,0,1,v1,2026-12-02 14:58:13
+ctrl-show_labels-true-8,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmin,ctrl_show_labels,category,Rice,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.6,0,1,v1,2026-12-02 14:58:15
+vtf-2776,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmin,medium,category,Soybean,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.6,0,1,v1,2026-12-02 14:58:17
+ctrl-grid-dense-1,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmin,ctrl_grid,category,Rice,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.59,0,1,v1,2026-12-02 14:58:20
+vtf-3098,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmin,medium,category,Bajra,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.59,0,1,v1,2026-12-02 14:58:22
+vtf-2601,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmin,easy,category,Soybean,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.7,0,1,v1,2026-12-02 14:58:25
+ctrl-truncated_axis-true-8,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmin,ctrl_truncated_axis,category,Rice,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.62,0,1,v1,2026-12-02 14:58:27
+vtf-2671,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmin,easy,category,Garlic,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.6,0,1,v1,2026-12-02 14:58:29
+vtf-2118,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmin,medium,category,Jowar,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.6,0,1,v1,2026-12-02 14:58:32
+vtf-2650,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmin,easy,category,Jowar,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.5,0,1,v1,2026-12-02 14:58:34
+vtf-3224,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmin,easy,category,Maize,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.57,0,1,v1,2026-12-02 14:58:37
+ctrl-legend_overlap-true-1,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmin,ctrl_legend_overlap,category,Rice,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.6,0,1,v1,2026-12-02 14:58:39
+ctrl-tight_values-false-1,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmin,ctrl_tight_values,category,Rice,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.6,0,1,v1,2026-12-02 14:58:41
+vtf-2986,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmin,hard,category,Chana,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.62,0,1,v1,2026-12-02 14:58:44
+vtf-2419,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmin,easy,category,Groundnut,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.6,0,1,v1,2026-12-02 14:58:46
+ctrl-truncated_axis-false-1,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmin,ctrl_truncated_axis,category,Rice,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.6,0,1,v1,2026-12-02 14:58:49
+ctrl-truncated_axis-true-1,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmin,ctrl_truncated_axis,category,Rice,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.61,0,1,v1,2026-12-02 14:58:51
+vtf-3133,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmin,easy,category,Soybean,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.58,0,1,v1,2026-12-02 14:58:53
+ctrl-rotation-90-1,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmin,ctrl_rotation,category,Rice,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.6,0,1,v1,2026-12-02 14:58:56
+vtf-2951,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmin,easy,category,Maize,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.61,0,1,v1,2026-12-02 14:58:58
+vtf-2398,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmin,hard,category,Bajra,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.6,0,1,v1,2026-12-02 14:59:01
+vtf-2286,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmin,easy,category,Groundnut,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.59,0,1,v1,2026-12-02 14:59:03
+ctrl-n_categories-4-8,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmin,ctrl_n_categories,category,Rice,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.6,0,1,v1,2026-12-02 14:59:05
+ctrl-n_categories-10-1,groq-llama4-scout,meta-llama/llama-4-scout-17b-16e-instruct,argmin,ctrl_n_categories,category,Rice,,,,0,"http_404:{""error"":{""message"":""The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it."",""type"":""invalid_request_error"",""code",9.59,0,1,v1,2026-12-02 14:59:08
+vtf-3041,groq-llama4-scout,qwen/qwen3.8-27b,argmax,medium,category,Bajra,ANSWER: Garlic,Garlic,0,1,,0.21,0,1,v1,2026-12-02 14:59:26
+vtf-2250,groq-llama4-scout,qwen/qwen3.8-27b,argmax,medium,category,Tomato,ANSWER: Turmeric,Turmeric,0,1,,2.61,0,1,v1,2026-12-02 14:59:29
+vtf-2873,groq-llama4-scout,qwen/qwen3.8-27b,argmax,easy,category,Maize,ANSWER: Tomato,Tomato,0,1,,4.96,0,1,v1,2026-12-02 14:59:31
+vtf-3097,groq-llama4-scout,qwen/qwen3.8-27b,argmax,extreme,category,Garlic,ANSWER: Garlic,Garlic,1,1,,7.39,0,1,v1,2026-12-02 14:59:33
+vtf-2278,groq-llama4-scout,qwen/qwen3.8-27b,argmax,hard,category,Wheat,ANSWER: Garlic,Garlic,0,1,,9.57,0,1,v1,2026-12-02 14:59:36
+ctrl-grid-sparse-7,groq-llama4-scout,qwen/qwen3.8-27b,argmax,ctrl_grid,category,Garlic,ANSWER: Garlic,Garlic,1,1,,9.56,0,1,v1,2026-12-02 14:59:38
+vtf-2075,groq-llama4-scout,qwen/qwen3.8-27b,argmax,hard,category,Potato,ANSWER: Garlic,Garlic,0,1,,9.6,0,1,v1,2026-12-02 14:59:41
+vtf-2446,groq-llama4-scout,qwen/qwen3.8-27b,argmax,easy,category,Maize,ANSWER: Groundnut,Groundnut,0,1,,9.56,0,1,v1,2026-12-02 14:59:43
+vtf-2404,groq-llama4-scout,qwen/qwen3.8-27b,argmax,hard,category,Soybean,ANSWER: Garlic,Garlic,0,1,,9.63,0,1,v1,2026-12-02 14:59:45
+vtf-2264,groq-llama4-scout,qwen/qwen3.8-27b,argmax,hard,category,Chana,ANSWER: Turmeric,Turmeric,0,1,,9.63,0,1,v1,2026-12-02 14:59:48
+vtf-2915,groq-llama4-scout,qwen/qwen3.8-27b,argmax,hard,category,Rice,ANSWER: Garlic,Garlic,0,1,,9.61,0,1,v1,2026-12-02 14:59:50
+vtf-3027,groq-llama4-scout,qwen/qwen3.8-27b,argmax,easy,category,Bajra,ANSWER: Rice,Rice,0,1,,9.6,0,1,v1,2026-12-02 14:59:53
+vtf-2117,groq-llama4-scout,qwen/qwen3.8-27b,argmax,medium,category,Onion,ANSWER: Onion,Onion,1,1,,9.59,0,1,v1,2026-12-02 14:59:55
+vtf-2397,groq-llama4-scout,qwen/qwen3.8-27b,argmax,medium,category,Groundnut,ANSWER: Garlic,Garlic,0,1,,9.54,0,1,v1,2026-12-02 14:59:57
+vtf-2222,groq-llama4-scout,qwen/qwen3.8-27b,argmax,medium,category,Garlic,ANSWER: Garlic,Garlic,1,1,,9.59,0,1,v1,2026-12-02 15:00:00
+vtf-2579,groq-llama4-scout,qwen/qwen3.8-27b,argmax,easy,category,Soybean,ANSWER: Groundnut,Groundnut,0,1,,9.61,0,1,v1,2026-12-02 15:00:02
+ctrl-truncated_axis-false-7,groq-llama4-scout,qwen/qwen3.8-27b,argmax,ctrl_truncated_axis,category,Garlic,ANSWER: Garlic,Garlic,1,1,,9.6,0,1,v1,2026-12-02 15:00:05
+vtf-2425,groq-llama4-scout,qwen/qwen3.8-27b,argmax,extreme,category,Wheat,ANSWER: Groundnut,Groundnut,0,1,,10.84,0,1,v1,2026-12-02 15:00:08
+ctrl-rotation-90-14,groq-llama4-scout,qwen/qwen3.8-27b,argmax,ctrl_rotation,category,Turmeric,ANSWER: Turmeric,Turmeric,1,1,,10.2,0,1,v1,2026-12-02 15:00:10
+vtf-2103,groq-llama4-scout,qwen/qwen3.8-27b,argmax,extreme,category,Wheat,ANSWER: Turmeric,Turmeric,0,1,,9.66,0,1,v1,2026-12-02 15:00:12
+vtf-2859,groq-llama4-scout,qwen/qwen3.8-27b,argmax,medium,category,Soybean,ANSWER: Turmeric,Turmeric,0,1,,8.37,0,1,v1,2026-12-02 15:00:17
+ctrl-n_categories-4-7,groq-llama4-scout,qwen/qwen3.8-27b,argmax,ctrl_n_categories,category,Groundnut,ANSWER: Groundnut,Groundnut,1,1,,9.0,0,1,v1,2026-12-02 15:00:19
+vtf-3209,groq-llama4-scout,qwen/qwen3.8-27b,argmax,medium,category,Maize,ANSWER: Garlic,Garlic,0,1,,16.21,0,1,v1,2026-12-02 15:00:21
+vtf-2642,groq-llama4-scout,qwen/qwen3.8-27b,argmax,medium,category,Groundnut,ANSWER: Garlic,Garlic,0,1,,9.52,0,1,v1,2026-12-02 15:00:21
+vtf-2985,groq-llama4-scout,qwen/qwen3.8-27b,argmax,easy,category,Bajra,ANSWER: Garlic,Garlic,0,1,,7.24,0,1,v1,2026-12-02 15:00:24
+vtf-2054,groq-llama4-scout,qwen/qwen3.8-27b,argmax,medium,category,Potato,ANSWER: Groundnut,Groundnut,0,1,,7.32,0,1,v1,2026-12-02 15:00:26
+vtf-2509,groq-llama4-scout,qwen/qwen3.8-27b,argmax,medium,category,Bajra,ANSWER: Turmeric,Turmeric,0,1,,7.85,0,1,v1,2026-12-02 15:00:29
+vtf-2782,groq-llama4-scout,qwen/qwen3.8-27b,argmax,hard,category,Wheat,ANSWER: Garlic,Garlic,0,1,,9.61,0,1,v1,2026-12-02 15:00:31
+vtf-2628,groq-llama4-scout,qwen/qwen3.8-27b,argmax,easy,category,Potato,ANSWER: Potato,Potato,1,1,,9.98,0,1,v1,2026-12-02 15:00:34
+ctrl-rotation-90-7,groq-llama4-scout,qwen/qwen3.8-27b,argmax,ctrl_rotation,category,Garlic,ANSWER: Garlic,Garlic,1,1,,9.49,0,1,v1,2026-12-02 15:00:36
+vtf-2131,groq-llama4-scout,qwen/qwen3.8-27b,argmax,easy,category,Wheat,ANSWER: Tomato,Tomato,0,1,,9.57,0,1,v1,2026-12-02 15:00:38
+vtf-3006,groq-llama4-scout,qwen/qwen3.8-27b,argmax,easy,category,Soybean,ANSWER: Onion,Onion,0,1,,9.62,0,1,v1,2026-12-02 15:00:41
+vtf-2831,groq-llama4-scout,qwen/qwen3.8-27b,argmax,hard,category,Maize,ANSWER: Groundnut,Groundnut,0,1,,9.3,0,1,v1,2026-12-02 15:00:43
+ctrl-legend_overlap-true-7,groq-llama4-scout,qwen/qwen3.8-27b,argmax,ctrl_legend_overlap,category,Garlic,ANSWER: Garlic,Garlic,1,1,,9.65,0,1,v1,2026-12-02 15:00:45
+vtf-2747,groq-llama4-scout,qwen/qwen3.8-27b,argmax,medium,category,Mustard,ANSWER: Garlic,Garlic,0,1,,9.62,0,1,v1,2026-12-02 15:00:48
+vtf-2180,groq-llama4-scout,qwen/qwen3.8-27b,argmax,easy,category,Groundnut,ANSWER: Groundnut,Groundnut,1,1,,9.99,0,1,v1,2026-12-02 15:00:51
+vtf-2390,groq-llama4-scout,qwen/qwen3.8-27b,argmax,medium,category,Turmeric,ANSWER: Garlic,Garlic,0,1,,9.57,0,1,v1,2026-12-02 15:00:53
+vtf-2551,groq-llama4-scout,qwen/qwen3.8-27b,argmax,hard,category,Soybean,ANSWER: Garlic,Garlic,0,1,,9.52,0,1,v1,2026-12-02 15:00:55
+vtf-2852,groq-llama4-scout,qwen/qwen3.8-27b,argmax,hard,category,Rice,ANSWER: Garlic,Garlic,0,1,,9.55,0,1,v1,2026-12-02 15:00:57
+vtf-3076,groq-llama4-scout,qwen/qwen3.8-27b,argmax,hard,category,Potato,ANSWER: Garlic,Garlic,0,1,,9.18,0,1,v1,2026-12-02 15:01:00
+vtf-2895,groq-llama4-scout,qwen/qwen3.8-27b,argmin,extreme,category,Rice,ANSWER: Maize,Maize,0,1,,10.42,0,1,v1,2026-12-02 15:01:03
+vtf-2524,groq-llama4-scout,qwen/qwen3.8-27b,argmin,hard,category,Rice,ANSWER: Maize,Maize,0,1,,9.63,0,1,v1,2026-12-02 15:01:05
+vtf-2237,groq-llama4-scout,qwen/qwen3.8-27b,argmin,hard,category,Onion,ANSWER: Onion,Onion,1,1,,9.61,0,1,v1,2026-12-02 15:01:07
+vtf-3056,groq-llama4-scout,qwen/qwen3.8-27b,argmin,easy,category,Maize,ANSWER: Maize,Maize,1,1,,10.58,0,1,v1,2026-12-02 15:01:10
+vtf-2916,groq-llama4-scout,qwen/qwen3.8-27b,argmin,hard,category,Bajra,ANSWER: Bajra,Bajra,1,1,,8.69,0,1,v1,2026-12-02 15:01:12
+vtf-3154,groq-llama4-scout,qwen/qwen3.8-27b,argmin,medium,category,Wheat,ANSWER: Bajra,Bajra,0,1,,9.57,0,1,v1,2026-12-02 15:01:14
+vtf-2370,groq-llama4-scout,qwen/qwen3.8-27b,argmin,medium,category,Soybean,ANSWER: Wheat,Wheat,0,1,,9.62,0,1,v1,2026-12-02 15:01:17
+ctrl-rotation-0-8,groq-llama4-scout,qwen/qwen3.8-27b,argmin,ctrl_rotation,category,Rice,ANSWER: Bajra,Bajra,0,1,,8.63,0,1,v1,2026-12-02 15:01:19
+ctrl-grid-none-8,groq-llama4-scout,qwen/qwen3.8-27b,argmin,ctrl_grid,category,Rice,ANSWER: Bajra,Bajra,0,1,,9.58,0,1,v1,2026-12-02 15:01:21
+ctrl-show_labels-true-8,groq-llama4-scout,qwen/qwen3.8-27b,argmin,ctrl_show_labels,category,Rice,ANSWER: Bajra,Bajra,0,1,,9.61,0,1,v1,2026-12-02 15:01:24
+vtf-2776,groq-llama4-scout,qwen/qwen3.8-27b,argmin,medium,category,Soybean,ANSWER: Tomato,Tomato,0,1,,9.55,0,1,v1,2026-12-02 15:01:26
+ctrl-grid-dense-1,groq-llama4-scout,qwen/qwen3.8-27b,argmin,ctrl_grid,category,Rice,ANSWER: Maize,Maize,0,1,,9.58,0,1,v1,2026-12-02 15:01:29
+vtf-3098,groq-llama4-scout,qwen/qwen3.8-27b,argmin,medium,category,Bajra,ANSWER: Jowar,Jowar,0,1,,9.63,0,1,v1,2026-12-02 15:01:31
+vtf-2601,groq-llama4-scout,qwen/qwen3.8-27b,argmin,easy,category,Soybean,ANSWER: Jowar,Jowar,0,1,,9.6,0,1,v1,2026-12-02 15:01:33
+ctrl-truncated_axis-true-8,groq-llama4-scout,qwen/qwen3.8-27b,argmin,ctrl_truncated_axis,category,Rice,ANSWER: Bajra,Bajra,0,1,,9.6,0,1,v1,2026-12-02 15:01:36
+vtf-2671,groq-llama4-scout,qwen/qwen3.8-27b,argmin,easy,category,Garlic,ANSWER: Jowar,Jowar,0,1,,9.62,0,1,v1,2026-12-02 15:01:38
+vtf-2118,groq-llama4-scout,qwen/qwen3.8-27b,argmin,medium,category,Jowar,ANSWER: Maize,Maize,0,1,,9.78,0,1,v1,2026-12-02 15:01:41
+vtf-2650,groq-llama4-scout,qwen/qwen3.8-27b,argmin,easy,category,Jowar,ANSWER: Jowar,Jowar,1,1,,9.61,0,1,v1,2026-12-02 15:01:43
+vtf-3224,groq-llama4-scout,qwen/qwen3.8-27b,argmin,easy,category,Maize,ANSWER: Maize,Maize,1,1,,9.66,0,1,v1,2026-12-02 15:01:45
+ctrl-legend_overlap-true-1,groq-llama4-scout,qwen/qwen3.8-27b,argmin,ctrl_legend_overlap,category,Rice,ANSWER: Maize,Maize,0,1,,9.74,0,1,v1,2026-12-02 15:01:48
+ctrl-tight_values-false-1,groq-llama4-scout,qwen/qwen3.8-27b,argmin,ctrl_tight_values,category,Rice,ANSWER: Maize,Maize,0,1,,9.4,0,1,v1,2026-12-02 15:01:50
+vtf-2986,groq-llama4-scout,qwen/qwen3.8-27b,argmin,hard,category,Chana,ANSWER: Potato,Potato,0,1,,9.57,0,1,v1,2026-12-02 15:01:53
+vtf-2419,groq-llama4-scout,qwen/qwen3.8-27b,argmin,easy,category,Groundnut,ANSWER: Rice,Rice,0,1,,9.53,0,1,v1,2026-12-02 15:01:55
+ctrl-truncated_axis-false-1,groq-llama4-scout,qwen/qwen3.8-27b,argmin,ctrl_truncated_axis,category,Rice,ANSWER: Maize,Maize,0,1,,9.43,0,1,v1,2026-12-02 15:01:57
+ctrl-truncated_axis-true-1,groq-llama4-scout,qwen/qwen3.8-27b,argmin,ctrl_truncated_axis,category,Rice,ANSWER: Maize,Maize,0,1,,9.6,0,1,v1,2026-12-02 15:02:00
+vtf-3133,groq-llama4-scout,qwen/qwen3.8-27b,argmin,easy,category,Soybean,ANSWER: Bajra,Bajra,0,1,,9.65,0,1,v1,2026-12-02 15:02:02
+ctrl-rotation-90-1,groq-llama4-scout,qwen/qwen3.8-27b,argmin,ctrl_rotation,category,Rice,ANSWER: Maize,Maize,0,1,,9.61,0,1,v1,2026-12-02 15:02:05
+vtf-2951,groq-llama4-scout,qwen/qwen3.8-27b,argmin,easy,category,Maize,ANSWER: Maize,Maize,1,1,,10.03,0,1,v1,2026-12-02 15:02:07
+vtf-2398,groq-llama4-scout,qwen/qwen3.8-27b,argmin,hard,category,Bajra,ANSWER: Jowar,Jowar,0,1,,10.08,0,1,v1,2026-12-02 15:02:10
+vtf-2286,groq-llama4-scout,qwen/qwen3.8-27b,argmin,easy,category,Groundnut,ANSWER: Jowar,Jowar,0,1,,9.59,0,1,v1,2026-12-02 15:02:12
+ctrl-n_categories-4-8,groq-llama4-scout,qwen/qwen3.8-27b,argmin,ctrl_n_categories,category,Rice,ANSWER: Maize,Maize,0,1,,9.59,0,1,v1,2026-12-02 15:02:14
+ctrl-n_categories-10-1,groq-llama4-scout,qwen/qwen3.8-27b,argmin,ctrl_n_categories,category,Rice,ANSWER: Maize,Maize,0,1,,9.19,0,1,v1,2026-12-02 15:02:17
+vtf-2111,groq-llama4-scout,qwen/qwen3.8-27b,argmin,hard,category,Rice,ANSWER: Potato,Potato,0,1,,9.13,0,1,v1,2026-12-02 15:02:19
+vtf-2363,groq-llama4-scout,qwen/qwen3.8-27b,argmin,easy,category,Mustard,ANSWER: Jowar,Jowar,0,1,,10.95,0,1,v1,2026-12-02 15:02:23
+vtf-2342,groq-llama4-scout,qwen/qwen3.8-27b,argmin,hard,category,Wheat,ANSWER: Jowar,Jowar,0,1,,9.61,0,1,v1,2026-12-02 15:02:24
+ctrl-n_categories-7-8,groq-llama4-scout,qwen/qwen3.8-27b,argmin,ctrl_n_categories,category,Rice,ANSWER: Maize,Maize,0,1,,9.6,0,1,v1,2026-12-02 15:02:26
+vtf-2097,groq-llama4-scout,qwen/qwen3.8-27b,argmin,easy,category,Tomato,ANSWER: Potato,Potato,0,1,,9.64,0,1,v1,2026-12-02 15:02:29
+vtf-2405,groq-llama4-scout,qwen/qwen3.8-27b,argmin,easy,category,Onion,ANSWER: Potato,Potato,0,1,,8.21,0,1,v1,2026-12-02 15:02:31
+vtf-2090,groq-llama4-scout,qwen/qwen3.8-27b,argmin,medium,category,Jowar,ANSWER: Jowar,Jowar,1,1,,9.61,0,1,v1,2026-12-02 15:02:33
+vtf-3063,groq-llama4-scout,qwen/qwen3.8-27b,argmin,medium,category,Potato,ANSWER: Maize,Maize,0,1,,9.58,0,1,v1,2026-12-02 15:02:36
+ctrl-truncated_axis-false-5,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,ctrl_truncated_axis,category,Bajra,ANSWER: Onion,Onion,0,1,,9.58,0,1,v1,2026-12-02 15:02:38
+vtf-3081,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,hard,category,Chana,ANSWER: Garlic,Garlic,0,1,,9.62,0,1,v1,2026-12-02 15:02:41
+vtf-2528,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,hard,category,Chana,ANSWER: Garlic,Garlic,0,1,,9.58,0,1,v1,2026-12-02 15:02:43
+vtf-3053,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,hard,category,Potato,ANSWER: Tomato,Tomato,0,1,,9.63,0,1,v1,2026-12-02 15:02:45
+vtf-2199,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,hard,category,Maize,ANSWER: Groundnut,Groundnut,0,1,,9.63,0,1,v1,2026-12-02 15:02:48
+vtf-3207,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,easy,category,Potato,ANSWER: Garlic,Garlic,0,1,,9.57,0,1,v1,2026-12-02 15:02:50
+vtf-2409,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,easy,category,Soybean,ANSWER: Mustard,Mustard,0,1,,9.6,0,1,v1,2026-12-02 15:02:53
+vtf-2808,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,easy,category,Rice,ANSWER: Potato,Potato,0,1,,9.57,0,1,v1,2026-12-02 15:02:55
+ctrl-show_labels-false-5,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,ctrl_show_labels,category,Bajra,ANSWER: Onion,Onion,0,1,,9.55,0,1,v1,2026-12-02 15:02:57
+vtf-2682,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,medium,category,Rice,ANSWER: Tomato,Tomato,0,1,,9.62,0,1,v1,2026-12-02 15:03:00
+vtf-2486,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,medium,category,Onion,ANSWER: Garlic,Garlic,0,1,,9.62,0,1,v1,2026-12-02 15:03:02
+vtf-2276,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,medium,category,Chana,ANSWER: Onion,Onion,0,1,,9.72,0,1,v1,2026-12-02 15:03:05
+vtf-2423,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,easy,category,Mustard,ANSWER: Garlic,Garlic,0,1,,9.66,0,1,v1,2026-12-02 15:03:07
+vtf-2164,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,medium,category,Tomato,ANSWER: Onion,Onion,0,1,,9.6,0,1,v1,2026-12-02 15:03:09
+vtf-2171,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,hard,category,Chana,ANSWER: Tomato,Tomato,0,1,,9.58,0,1,v1,2026-12-02 15:03:12
+vtf-3165,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,extreme,category,Jowar,ANSWER: Onion,Onion,0,1,,9.55,0,1,v1,2026-12-02 15:03:14
+ctrl-legend_overlap-true-12,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,ctrl_legend_overlap,category,Onion,ANSWER: Onion,Onion,1,1,,9.52,0,1,v1,2026-12-02 15:03:17
+vtf-2325,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,extreme,category,Tomato,ANSWER: Tomato,Tomato,1,1,,9.6,0,1,v1,2026-12-02 15:03:19
+vtf-2892,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,easy,category,Mustard,ANSWER: Potato,Potato,0,1,,9.6,0,1,v1,2026-12-02 15:03:21
+ctrl-rotation-0-5,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,ctrl_rotation,category,Bajra,ANSWER: Onion,Onion,0,1,,9.53,0,1,v1,2026-12-02 15:03:24
+ctrl-show_labels-false-12,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,ctrl_show_labels,category,Onion,ANSWER: Onion,Onion,1,1,,9.6,0,1,v1,2026-12-02 15:03:26
+ctrl-truncated_axis-true-5,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,ctrl_truncated_axis,category,Bajra,ANSWER: Onion,Onion,0,1,,9.59,0,1,v1,2026-12-02 15:03:29
+vtf-2066,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,easy,category,Mustard,ANSWER: Onion,Onion,0,1,,9.98,0,1,v1,2026-12-02 15:03:31
+ctrl-legend_overlap-true-5,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,ctrl_legend_overlap,category,Bajra,ANSWER: Onion,Onion,0,1,,9.62,0,1,v1,2026-12-02 15:03:33
+ctrl-rotation-90-12,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,ctrl_rotation,category,Onion,ANSWER: Onion,Onion,1,1,,9.61,0,1,v1,2026-12-02 15:03:36
+vtf-2703,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,hard,category,Jowar,ANSWER: Onion,Onion,0,1,,9.62,0,1,v1,2026-12-02 15:03:38
+vtf-2381,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,hard,category,Onion,ANSWER: Tomato,Tomato,0,1,,9.22,0,1,v1,2026-12-02 15:03:41
+vtf-3039,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,medium,category,Bajra,ANSWER: Tomato,Tomato,0,1,,9.58,0,1,v1,2026-12-02 15:03:43
+vtf-2724,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,extreme,category,Groundnut,ANSWER: Turmeric,Turmeric,0,1,,9.66,0,1,v1,2026-12-02 15:03:45
+ctrl-truncated_axis-false-12,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,ctrl_truncated_axis,category,Onion,ANSWER: Onion,Onion,1,1,,9.61,0,1,v1,2026-12-02 15:03:48
+vtf-2759,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,medium,category,Bajra,ANSWER: Garlic,Garlic,0,1,,9.59,0,1,v1,2026-12-02 15:03:50
+ctrl-tight_values-false-5,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,ctrl_tight_values,category,Bajra,ANSWER: Onion,Onion,0,1,,9.58,0,1,v1,2026-12-02 15:03:53
+vtf-2829,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,medium,category,Jowar,ANSWER: Tomato,Tomato,0,1,,9.55,0,1,v1,2026-12-02 15:03:55
+vtf-2535,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,medium,category,Wheat,ANSWER: Garlic,Garlic,0,1,,9.65,0,1,v1,2026-12-02 15:03:57
+vtf-2437,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,easy,category,Bajra,ANSWER: Tomato,Tomato,0,1,,9.61,0,1,v1,2026-12-02 15:04:00
+vtf-2738,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,easy,category,Rice,ANSWER: Turmeric,Turmeric,0,1,,9.62,0,1,v1,2026-12-02 15:04:02
+vtf-2206,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,hard,category,Mustard,ANSWER: Turmeric,Turmeric,0,1,,9.59,0,1,v1,2026-12-02 15:04:05
+vtf-3088,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,extreme,category,Bajra,ANSWER: Onion,Onion,0,1,,9.57,0,1,v1,2026-12-02 15:04:07
+vtf-2038,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,hard,category,Turmeric,ANSWER: Turmeric,Turmeric,1,1,,9.67,0,1,v1,2026-12-02 15:04:09
+vtf-2241,groq-llama4-scout,qwen/qwen3.8-27b,biggest_change,extreme,category,Onion,ANSWER: Onion,Onion,1,1,,9.93,0,1,v1,2026-12-02 15:04:12
+vtf-2982,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,medium,integer,5,ANSWER: 3,3.0,0,1,,9.63,0,1,v1,2026-12-02 15:04:14
+vtf-2590,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,hard,integer,3,ANSWER: 4,4.0,0,1,,10.11,0,1,v1,2026-12-02 15:04:17
+ctrl-rotation-0-11,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,ctrl_rotation,integer,1,ANSWER: 3,3.0,0,1,,9.53,0,1,v1,2026-12-02 15:04:19
+vtf-2471,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,extreme,integer,2,ANSWER: 4,4.0,0,1,,9.24,0,1,v1,2026-12-02 15:04:21
+ctrl-rotation-90-4,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,ctrl_rotation,integer,5,ANSWER: 3,3.0,0,1,,9.68,0,1,v1,2026-12-02 15:04:24
+vtf-2968,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,easy,integer,2,ANSWER: 3,3.0,0,1,,9.04,0,1,v1,2026-12-02 15:04:26
+vtf-2499,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,easy,integer,1,ANSWER: 2,2.0,0,1,,9.6,0,1,v1,2026-12-02 15:04:29
+vtf-2030,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,medium,integer,2,ANSWER: 4,4.0,0,1,,9.62,0,1,v1,2026-12-02 15:04:31
+vtf-2219,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,hard,integer,3,ANSWER: 4,4.0,0,1,,9.83,0,1,v1,2026-12-02 15:04:34
+ctrl-grid-none-18,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,ctrl_grid,integer,2,ANSWER: 3,3.0,0,1,,9.61,0,1,v1,2026-12-02 15:04:36
+vtf-2296,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,medium,integer,3,ANSWER: 4,4.0,0,1,,10.05,0,1,v1,2026-12-02 15:04:39
+vtf-3178,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,medium,integer,4,ANSWER: 3,3.0,0,1,,9.6,0,1,v1,2026-12-02 15:04:41
+vtf-2149,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,easy,integer,2,ANSWER: 2,2.0,1,1,,9.26,0,1,v1,2026-12-02 15:04:43
+vtf-2618,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,hard,integer,5,ANSWER: 4,4.0,0,1,,10.18,0,1,v1,2026-12-02 15:04:46
+ctrl-truncated_axis-false-18,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,ctrl_truncated_axis,integer,2,ANSWER: 3,3.0,0,1,,9.16,0,1,v1,2026-12-02 15:04:48
+vtf-3143,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,easy,integer,3,ANSWER: 3,3.0,1,1,,9.61,0,1,v1,2026-12-02 15:04:50
+vtf-2800,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,hard,integer,4,ANSWER: 5,5.0,0,1,,9.78,0,1,v1,2026-12-02 15:04:53
+ctrl-n_categories-4-11,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,ctrl_n_categories,integer,0,ANSWER: 2,2.0,0,1,,9.05,0,1,v1,2026-12-02 15:04:55
+ctrl-rotation-45-18,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,ctrl_rotation,integer,2,ANSWER: 3,3.0,0,1,,9.57,0,1,v1,2026-12-02 15:04:57
+ctrl-tight_values-false-18,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,ctrl_tight_values,integer,2,ANSWER: 3,3.0,0,1,,9.95,0,1,v1,2026-12-02 15:05:00
+vtf-3101,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,hard,integer,2,ANSWER: 4,4.0,0,1,,9.42,0,1,v1,2026-12-02 15:05:02
+ctrl-legend_overlap-false-4,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,ctrl_legend_overlap,integer,5,ANSWER: 3,3.0,0,1,,9.83,0,1,v1,2026-12-02 15:05:05
+ctrl-n_categories-7-11,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,ctrl_n_categories,integer,1,ANSWER: 4,4.0,0,1,,9.59,0,1,v1,2026-12-02 15:05:07
+ctrl-grid-sparse-11,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,ctrl_grid,integer,1,ANSWER: 3,3.0,0,1,,9.24,0,1,v1,2026-12-02 15:05:09
+vtf-3031,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,easy,integer,2,ANSWER: 2,2.0,1,1,,9.61,0,1,v1,2026-12-02 15:05:12
+vtf-2450,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,hard,integer,4,ANSWER: 4,4.0,1,1,,9.34,0,1,v1,2026-12-02 15:05:14
+ctrl-rotation-45-11,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,ctrl_rotation,integer,1,ANSWER: 3,3.0,0,1,,9.57,0,1,v1,2026-12-02 15:05:17
+vtf-2401,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,hard,integer,0,ANSWER: 3,3.0,0,1,,9.63,0,1,v1,2026-12-02 15:05:19
+vtf-2765,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,hard,integer,4,ANSWER: 3,3.0,0,1,,9.56,0,1,v1,2026-12-02 15:05:21
+vtf-2352,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,hard,integer,5,ANSWER: 4,4.0,0,1,,9.59,0,1,v1,2026-12-02 15:05:24
+vtf-3220,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,easy,integer,2,ANSWER: 3,3.0,0,1,,9.59,0,1,v1,2026-12-02 15:05:26
+vtf-2044,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,medium,integer,4,ANSWER: 4,4.0,1,1,,10.32,0,1,v1,2026-12-02 15:05:29
+vtf-3003,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,easy,integer,1,ANSWER: 2,2.0,0,1,,9.62,0,1,v1,2026-12-02 15:05:31
+ctrl-truncated_axis-true-4,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,ctrl_truncated_axis,integer,5,ANSWER: 3,3.0,0,1,,9.62,0,1,v1,2026-12-02 15:05:33
+vtf-2940,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,medium,integer,1,ANSWER: 3,3.0,0,1,,9.61,0,1,v1,2026-12-02 15:05:36
+ctrl-n_categories-10-18,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,ctrl_n_categories,integer,2,ANSWER: 5,5.0,0,1,,8.89,0,1,v1,2026-12-02 15:05:38
+vtf-3122,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,easy,integer,2,ANSWER: 3,3.0,0,1,,9.61,0,1,v1,2026-12-02 15:05:41
+vtf-2947,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,easy,integer,4,ANSWER: 3,3.0,0,1,,9.56,0,1,v1,2026-12-02 15:05:43
+ctrl-grid-dense-4,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,ctrl_grid,integer,5,ANSWER: 3,3.0,0,1,,9.59,0,1,v1,2026-12-02 15:05:45
+vtf-3150,groq-llama4-scout,qwen/qwen3.8-27b,count_rose,medium,integer,4,ANSWER: 4,4.0,1,1,,9.59,0,1,v1,2026-12-02 15:05:48
+ctrl-truncated_axis-false-3,groq-llama4-scout,qwen/qwen3.8-27b,difference,ctrl_truncated_axis,number,28,ANSWER: 15,15.0,0,1,,9.59,0,1,v1,2026-12-02 15:05:50
+vtf-2995,groq-llama4-scout,qwen/qwen3.8-27b,difference,extreme,number,3,ANSWER: 150,150.0,0,1,,9.63,0,1,v1,2026-12-02 15:05:53
+ctrl-rotation-90-17,groq-llama4-scout,qwen/qwen3.8-27b,difference,ctrl_rotation,number,10,ANSWER: 15,15.0,0,1,,9.6,0,1,v1,2026-12-02 15:05:55
+vtf-2547,groq-llama4-scout,qwen/qwen3.8-27b,difference,extreme,number,1,ANSWER: 15,15.0,0,1,,9.58,0,1,v1,2026-12-02 15:05:57
+vtf-2043,groq-llama4-scout,qwen/qwen3.8-27b,difference,extreme,number,12,ANSWER: 15,15.0,0,1,,9.62,0,1,v1,2026-12-02 15:06:00
+vtf-3016,groq-llama4-scout,qwen/qwen3.8-27b,difference,hard,number,49,ANSWER: 15,15.0,0,1,,9.61,0,1,v1,2026-12-02 15:06:02
+vtf-3142,groq-llama4-scout,qwen/qwen3.8-27b,difference,medium,number,22,ANSWER: 15,15.0,0,1,,9.59,0,1,v1,2026-12-02 15:06:05
+ctrl-n_categories-10-10,groq-llama4-scout,qwen/qwen3.8-27b,difference,ctrl_n_categories,number,31,ANSWER: 15,15.0,0,1,,9.86,0,1,v1,2026-12-02 15:06:07
+vtf-2925,groq-llama4-scout,qwen/qwen3.8-27b,difference,medium,number,12,ANSWER: 15,15.0,0,1,,9.57,0,1,v1,2026-12-02 15:06:09
+ctrl-grid-none-3,groq-llama4-scout,qwen/qwen3.8-27b,difference,ctrl_grid,number,28,ANSWER: 15,15.0,0,1,,9.58,0,1,v1,2026-12-02 15:06:12
+vtf-2673,groq-llama4-scout,qwen/qwen3.8-27b,difference,easy,number,43,ANSWER: 15,15.0,0,1,,9.65,0,1,v1,2026-12-02 15:06:14
+vtf-2449,groq-llama4-scout,qwen/qwen3.8-27b,difference,hard,number,7,ANSWER: 15,15.0,0,1,,9.6,0,1,v1,2026-12-02 15:06:17
+vtf-2820,groq-llama4-scout,qwen/qwen3.8-27b,difference,easy,number,53,ANSWER: 15,15.0,0,1,,9.6,0,1,v1,2026-12-02 15:06:19
+ctrl-rotation-0-17,groq-llama4-scout,qwen/qwen3.8-27b,difference,ctrl_rotation,number,10,ANSWER: 15,15.0,0,1,,9.59,0,1,v1,2026-12-02 15:06:21
+vtf-2134,groq-llama4-scout,qwen/qwen3.8-27b,difference,hard,number,6,ANSWER: 15,15.0,0,1,,9.55,0,1,v1,2026-12-02 15:06:24
+ctrl-n_categories-10-3,groq-llama4-scout,qwen/qwen3.8-27b,difference,ctrl_n_categories,number,10,ANSWER: 15,15.0,0,1,,9.33,0,1,v1,2026-12-02 15:06:26
+vtf-2064,groq-llama4-scout,qwen/qwen3.8-27b,difference,hard,number,5,ANSWER: 15,15.0,0,1,,9.59,0,1,v1,2026-12-02 15:06:29
+ctrl-n_categories-4-10,groq-llama4-scout,qwen/qwen3.8-27b,difference,ctrl_n_categories,number,21,ANSWER: 15,15.0,0,1,,9.72,0,1,v1,2026-12-02 15:06:31
+vtf-2869,groq-llama4-scout,qwen/qwen3.8-27b,difference,medium,number,17,ANSWER: 15,15.0,0,1,,9.86,0,1,v1,2026-12-02 15:06:34
+vtf-2218,groq-llama4-scout,qwen/qwen3.8-27b,difference,easy,number,5,ANSWER: 15,15.0,0,1,,9.59,0,1,v1,2026-12-02 15:06:36
+vtf-2302,groq-llama4-scout,qwen/qwen3.8-27b,difference,extreme,number,10,ANSWER: 15,15.0,0,1,,9.61,0,1,v1,2026-12-02 15:06:38
+vtf-2470,groq-llama4-scout,qwen/qwen3.8-27b,difference,extreme,number,8,ANSWER: 15,15.0,0,1,,9.46,0,1,v1,2026-12-02 15:06:41
+ctrl-truncated_axis-false-17,groq-llama4-scout,qwen/qwen3.8-27b,difference,ctrl_truncated_axis,number,10,ANSWER: 15,15.0,0,1,,9.34,0,1,v1,2026-12-02 15:06:43
+vtf-3170,groq-llama4-scout,qwen/qwen3.8-27b,difference,medium,number,44,ANSWER: 15,15.0,0,1,,9.61,0,1,v1,2026-12-02 15:06:45
+vtf-2589,groq-llama4-scout,qwen/qwen3.8-27b,difference,medium,number,5,ANSWER: 15,15.0,0,1,,9.6,0,1,v1,2026-12-02 15:06:48
+vtf-2526,groq-llama4-scout,qwen/qwen3.8-27b,difference,hard,number,12,ANSWER: 15,15.0,0,1,,9.66,0,1,v1,2026-12-02 15:06:50
+ctrl-legend_overlap-false-17,groq-llama4-scout,qwen/qwen3.8-27b,difference,ctrl_legend_overlap,number,10,ANSWER: 15,15.0,0,1,,9.6,0,1,v1,2026-12-02 15:06:53
+vtf-2778,groq-llama4-scout,qwen/qwen3.8-27b,difference,easy,number,7,ANSWER: 15,15.0,0,1,,9.63,0,1,v1,2026-12-02 15:06:55
+vtf-3128,groq-llama4-scout,qwen/qwen3.8-27b,difference,hard,number,2,ANSWER: 15,15.0,0,1,,10.11,0,1,v1,2026-12-02 15:06:58
+vtf-2967,groq-llama4-scout,qwen/qwen3.8-27b,difference,medium,number,22,ANSWER: 15,15.0,0,1,,9.55,0,1,v1,2026-12-02 15:07:00
+vtf-2386,groq-llama4-scout,qwen/qwen3.8-27b,difference,medium,number,37,ANSWER: 10,10.0,0,1,,9.72,0,1,v1,2026-12-02 15:07:02
+vtf-2029,groq-llama4-scout,qwen/qwen3.8-27b,difference,hard,number,18,ANSWER: 15,15.0,0,1,,9.66,0,1,v1,2026-12-02 15:07:05
+vtf-3121,groq-llama4-scout,qwen/qwen3.8-27b,difference,medium,number,10,ANSWER: 15,15.0,0,1,,9.07,0,1,v1,2026-12-02 15:07:07
+vtf-2316,groq-llama4-scout,qwen/qwen3.8-27b,difference,extreme,number,27,ANSWER: 15,15.0,0,1,,9.62,0,1,v1,2026-12-02 15:07:09
+vtf-2533,groq-llama4-scout,qwen/qwen3.8-27b,difference,hard,number,19,ANSWER: 15,15.0,0,1,,9.47,0,1,v1,2026-12-02 15:07:12
+vtf-2729,groq-llama4-scout,qwen/qwen3.8-27b,difference,extreme,number,8,ANSWER: 15,15.0,0,1,,9.53,0,1,v1,2026-12-02 15:07:14
+ctrl-tight_values-true-17,groq-llama4-scout,qwen/qwen3.8-27b,difference,ctrl_tight_values,number,7,ANSWER: 15,15.0,0,1,,9.64,0,1,v1,2026-12-02 15:07:17
+vtf-2960,groq-llama4-scout,qwen/qwen3.8-27b,difference,hard,number,17,ANSWER: 15,15.0,0,1,,9.57,0,1,v1,2026-12-02 15:07:19
+vtf-2918,groq-llama4-scout,qwen/qwen3.8-27b,difference,medium,number,24,ANSWER: 15,15.0,0,1,,9.58,0,1,v1,2026-12-02 15:07:21
+vtf-2036,groq-llama4-scout,qwen/qwen3.8-27b,difference,extreme,number,24,ANSWER: 15,15.0,0,1,,9.58,0,1,v1,2026-12-02 15:07:24
+ctrl-legend_overlap-true-9,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,ctrl_legend_overlap,category,Wheat,ANSWER: Tomato,Tomato,0,1,,9.96,0,1,v1,2026-12-02 15:07:27
+vtf-3099,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,hard,category,Chana,ANSWER: Chana,Chana,1,1,,9.61,0,1,v1,2026-12-02 15:07:29
+ctrl-tight_values-false-9,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,ctrl_tight_values,category,Wheat,ANSWER: Tomato,Tomato,0,1,,9.66,0,1,v1,2026-12-02 15:07:31
+ctrl-tight_values-true-16,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,ctrl_tight_values,category,Soybean,ANSWER: Soybean,Soybean,1,1,,10.49,0,1,v1,2026-12-02 15:07:34
+vtf-2357,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,easy,category,Potato,ANSWER: Chana,Chana,0,1,,9.19,0,1,v1,2026-12-02 15:07:36
+vtf-2742,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,hard,category,Rice,ANSWER: Chana,Chana,0,1,,9.59,0,1,v1,2026-12-02 15:07:38
+vtf-2154,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,medium,category,Groundnut,ANSWER: Groundnut,Groundnut,1,1,,9.54,0,1,v1,2026-12-02 15:07:41
+ctrl-rotation-90-2,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,ctrl_rotation,category,Groundnut,ANSWER: Groundnut,Groundnut,1,1,,8.72,0,1,v1,2026-12-02 15:07:43
+vtf-2903,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,medium,category,Potato,ANSWER: Tomato,Tomato,0,1,,9.62,0,1,v1,2026-12-02 15:07:45
+vtf-2574,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,easy,category,Chana,ANSWER: Chana,Chana,1,1,,9.61,0,1,v1,2026-12-02 15:07:48
+vtf-3078,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,medium,category,Bajra,ANSWER: Tomato,Tomato,0,1,,9.78,0,1,v1,2026-12-02 15:07:50
+ctrl-truncated_axis-false-2,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,ctrl_truncated_axis,category,Groundnut,ANSWER: Groundnut,Groundnut,1,1,,9.59,0,1,v1,2026-12-02 15:07:53
+ctrl-grid-none-16,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,ctrl_grid,category,Jowar,ANSWER: Soybean,Soybean,0,1,,9.6,0,1,v1,2026-12-02 15:07:55
+vtf-2623,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,easy,category,Garlic,ANSWER: Garlic,Garlic,1,1,,9.63,0,1,v1,2026-12-02 15:07:57
+vtf-3106,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,medium,category,Maize,ANSWER: Mustard,Mustard,0,1,,9.43,0,1,v1,2026-12-02 15:08:00
+vtf-2497,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,hard,category,Groundnut,ANSWER: Groundnut,Groundnut,1,1,,9.59,0,1,v1,2026-12-02 15:08:02
+vtf-2819,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,medium,category,Groundnut,ANSWER: Turmeric,Turmeric,0,1,,9.62,0,1,v1,2026-12-02 15:08:05
+vtf-2700,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,extreme,category,Wheat,ANSWER: Chana,Chana,0,1,,9.58,0,1,v1,2026-12-02 15:08:07
+vtf-2294,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,extreme,category,Garlic,ANSWER: Garlic,Garlic,1,1,,9.6,0,1,v1,2026-12-02 15:08:09
+vtf-3036,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,medium,category,Jowar,ANSWER: Tomato,Tomato,0,1,,9.86,0,1,v1,2026-12-02 15:08:12
+vtf-2399,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,extreme,category,Mustard,ANSWER: Mustard,Mustard,1,1,,9.62,0,1,v1,2026-12-02 15:08:14
+vtf-2462,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,easy,category,Onion,ANSWER: Garlic,Garlic,0,1,,9.57,0,1,v1,2026-12-02 15:08:17
+vtf-3162,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,easy,category,Bajra,ANSWER: Groundnut,Groundnut,0,1,,9.6,0,1,v1,2026-12-02 15:08:19
+ctrl-tight_values-false-2,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,ctrl_tight_values,category,Groundnut,ANSWER: Groundnut,Groundnut,1,1,,9.34,0,1,v1,2026-12-02 15:08:21
+vtf-2805,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,easy,category,Maize,ANSWER: Wheat,Wheat,0,1,,9.59,0,1,v1,2026-12-02 15:08:24
+vtf-3120,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,extreme,category,Chana,ANSWER: Chana,Chana,1,1,,9.63,0,1,v1,2026-12-02 15:08:26
+vtf-2602,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,easy,category,Potato,ANSWER: Rice,Rice,0,1,,9.58,0,1,v1,2026-12-02 15:08:29
+ctrl-n_categories-7-16,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,ctrl_n_categories,category,Tomato,ANSWER: Tomato,Tomato,1,1,,9.63,0,1,v1,2026-12-02 15:08:31
+vtf-2343,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,medium,category,Mustard,ANSWER: Mustard,Mustard,1,1,,9.55,0,1,v1,2026-12-02 15:08:33
+ctrl-legend_overlap-false-9,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,ctrl_legend_overlap,category,Wheat,ANSWER: Tomato,Tomato,0,1,,9.81,0,1,v1,2026-12-02 15:08:36
+vtf-2770,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,medium,category,Chana,ANSWER: Garlic,Garlic,0,1,,9.62,0,1,v1,2026-12-02 15:08:38
+vtf-2224,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,hard,category,Wheat,ANSWER: Wheat,Wheat,1,1,,9.56,0,1,v1,2026-12-02 15:08:41
+ctrl-show_labels-false-9,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,ctrl_show_labels,category,Wheat,ANSWER: Tomato,Tomato,0,1,,9.59,0,1,v1,2026-12-02 15:08:43
+vtf-2133,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,medium,category,Chana,ANSWER: Chana,Chana,1,1,,9.37,0,1,v1,2026-12-02 15:08:45
+vtf-2644,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,hard,category,Rice,ANSWER: Rice,Rice,1,1,,9.58,0,1,v1,2026-12-02 15:08:48
+vtf-2392,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,extreme,category,Rice,ANSWER: Turmeric,Turmeric,0,1,,9.85,0,1,v1,2026-12-02 15:08:50
+vtf-2245,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,hard,category,Chana,ANSWER: Garlic,Garlic,0,1,,9.65,0,1,v1,2026-12-02 15:08:53
+vtf-3050,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,hard,category,Groundnut,ANSWER: Garlic,Garlic,0,1,,9.57,0,1,v1,2026-12-02 15:08:55
+ctrl-show_labels-false-2,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,ctrl_show_labels,category,Groundnut,ANSWER: Groundnut,Groundnut,1,1,,9.64,0,1,v1,2026-12-02 15:08:57
+vtf-2655,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,hard,integer,6,ANSWER: 4,4.0,0,1,,9.55,0,1,v1,2026-12-02 15:09:02
+vtf-2690,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,hard,integer,2,ANSWER: 4,4.0,0,1,,9.65,0,1,v1,2026-12-02 15:09:05
+vtf-3138,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,medium,integer,2,ANSWER: 2,2.0,1,1,,9.6,0,1,v1,2026-12-02 15:09:07
+vtf-3134,groq-llama4-scout,qwen/qwen3.8-27b,pairwise,hard,category,Turmeric,ANSWER: Turmeric,Turmeric,1,1,,17.92,0,1,v1,2026-12-02 15:09:08
+vtf-2123,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,easy,integer,3,ANSWER: 2,2.0,0,1,,7.2,0,1,v1,2026-12-02 15:09:09
+ctrl-grid-dense-6,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,ctrl_grid,integer,1,ANSWER: 3,3.0,0,1,,7.16,0,1,v1,2026-12-02 15:09:12
+vtf-3047,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,medium,integer,4,ANSWER: 3,3.0,0,1,,7.21,0,1,v1,2026-12-02 15:09:14
+vtf-2312,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,medium,integer,2,ANSWER: 3,3.0,0,1,,8.23,0,1,v1,2026-12-02 15:09:17
+vtf-2550,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,medium,integer,4,ANSWER: 3,3.0,0,1,,9.62,0,1,v1,2026-12-02 15:09:19
+vtf-2263,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,medium,integer,4,ANSWER: 3,3.0,0,1,,9.65,0,1,v1,2026-12-02 15:09:21
+vtf-2396,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,hard,integer,5,ANSWER: 4,4.0,0,1,,9.82,0,1,v1,2026-12-02 15:09:24
+vtf-2375,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,easy,integer,3,ANSWER: 2,2.0,0,1,,9.59,0,1,v1,2026-12-02 15:09:26
+vtf-2781,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,extreme,integer,9,ANSWER: 4,4.0,0,1,,9.58,0,1,v1,2026-12-02 15:09:29
+vtf-2641,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,easy,integer,2,ANSWER: 3,3.0,0,1,,9.55,0,1,v1,2026-12-02 15:09:31
+vtf-3005,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,easy,integer,3,ANSWER: 3,3.0,1,1,,9.38,0,1,v1,2026-12-02 15:09:33
+vtf-3215,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,medium,integer,4,ANSWER: 3,3.0,0,1,,9.73,0,1,v1,2026-12-02 15:09:36
+vtf-2046,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,medium,integer,2,ANSWER: 3,3.0,0,1,,9.62,0,1,v1,2026-12-02 15:09:38
+vtf-2669,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,medium,integer,5,ANSWER: 4,4.0,0,1,,9.64,0,1,v1,2026-12-02 15:09:41
+vtf-3061,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,easy,integer,2,ANSWER: 2,2.0,1,1,,9.57,0,1,v1,2026-12-02 15:09:43
+vtf-3054,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,easy,integer,1,ANSWER: 3,3.0,0,1,,9.55,0,1,v1,2026-12-02 15:09:45
+vtf-2053,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,hard,integer,3,ANSWER: 3,3.0,1,1,,9.6,0,1,v1,2026-12-02 15:09:48
+vtf-2270,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,easy,integer,1,ANSWER: 2,2.0,0,1,,9.82,0,1,v1,2026-12-02 15:09:50
+vtf-3096,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,hard,integer,4,ANSWER: 3,3.0,0,1,,9.57,0,1,v1,2026-12-02 15:09:53
+vtf-2102,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,easy,integer,3,ANSWER: 3,3.0,1,1,,9.5,0,1,v1,2026-12-02 15:09:55
+vtf-2417,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,medium,integer,4,ANSWER: 3,3.0,0,1,,9.62,0,1,v1,2026-12-02 15:09:57
+vtf-3208,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,medium,integer,1,ANSWER: 3,3.0,0,1,,9.33,0,1,v1,2026-12-02 15:10:00
+vtf-2984,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,medium,integer,3,ANSWER: 3,3.0,1,1,,10.22,0,1,v1,2026-12-02 15:10:03
+vtf-2872,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,easy,integer,2,ANSWER: 3,3.0,0,1,,9.61,0,1,v1,2026-12-02 15:10:05
+vtf-3173,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,easy,integer,4,ANSWER: 3,3.0,0,1,,9.54,0,1,v1,2026-12-02 15:10:07
+vtf-3166,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,easy,integer,3,ANSWER: 2,2.0,0,1,,9.58,0,1,v1,2026-12-02 15:10:09
+vtf-2403,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,medium,integer,4,ANSWER: 3,3.0,0,1,,9.0,0,1,v1,2026-12-02 15:10:12
+vtf-2942,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,hard,integer,4,ANSWER: 3,3.0,0,1,,9.61,0,1,v1,2026-12-02 15:10:14
+vtf-2256,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,hard,integer,6,ANSWER: 4,4.0,0,1,,9.63,0,1,v1,2026-12-02 15:10:17
+vtf-3012,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,easy,integer,1,ANSWER: 2,2.0,0,1,,10.18,0,1,v1,2026-12-02 15:10:19
+vtf-2382,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,medium,integer,3,ANSWER: 3,3.0,1,1,,9.74,0,1,v1,2026-12-02 15:10:21
+vtf-2032,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,medium,integer,2,ANSWER: 3,3.0,0,1,,9.63,0,1,v1,2026-12-02 15:10:24
+vtf-3040,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,medium,integer,2,ANSWER: 4,4.0,0,1,,9.68,0,1,v1,2026-12-02 15:10:26
+vtf-2683,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,medium,integer,4,ANSWER: 3,3.0,0,1,,9.11,0,1,v1,2026-12-02 15:10:29
+vtf-2767,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,easy,integer,1,ANSWER: 2,2.0,0,1,,9.95,0,1,v1,2026-12-02 15:10:31
+vtf-2354,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,easy,integer,1,ANSWER: 3,3.0,0,1,,9.63,0,1,v1,2026-12-02 15:10:33
+vtf-2137,groq-llama4-scout,qwen/qwen3.8-27b,threshold_count,medium,integer,5,ANSWER: 3,3.0,0,1,,9.48,0,1,v1,2026-12-02 15:10:36

@@ -1,0 +1,12 @@
+# Tested on Python 3.13 (works on 3.10+ with these pins; if pip cannot find a pin on
+# an older Python, relax that single line).
+numpy==2.5.3
+pandas==3.0.5
+matplotlib==3.11.2
+opencv-python-headless==5.0.0.93
+pydantic==2.13.5
+PyYAML==6.0.3
+python-dotenv==1.2.3
+httpx==0.29.0
+gradio==6.33.0
+pytest==9.1.1

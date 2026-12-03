@@ -1,0 +1,102 @@
+{
+  "raw": 1540,
+  "gate2": 1073,
+  "gate3": 1524,
+  "verified": 1070,
+  "gate1_run": true,
+  "gate1_families": {
+    "argmax": {
+      "n": 40,
+      "k": 11,
+      "acc": 0.275,
+      "lo": 0.1610785343314309,
+      "hi": 0.4283525083312457,
+      "chance": 0.16777777777777778,
+      "flagged": false
+    },
+    "argmin": {
+      "n": 40,
+      "k": 7,
+      "acc": 0.175,
+      "lo": 0.08745302996883066,
+      "hi": 0.3195029205439244,
+      "chance": 0.17666666666666667,
+      "flagged": false
+    },
+    "biggest_change": {
+      "n": 40,
+      "k": 7,
+      "acc": 0.175,
+      "lo": 0.08745302996883066,
+      "hi": 0.3195029205439244,
+      "chance": 0.1657043650793651,
+      "flagged": false
+    },
+    "count_rose": {
+      "n": 40,
+      "k": 6,
+      "acc": 0.15,
+      "lo": 0.07061091708507435,
+      "hi": 0.2907262603902003,
+      "chance": 0.1460921717171717,
+      "flagged": false
+    },
+    "difference": {
+      "n": 40,
+      "k": 0,
+      "acc": 0.0,
+      "lo": 0.0,
+      "hi": 0.08762453925039232,
+      "chance": 0.03,
+      "flagged": false
+    },
+    "pairwise": {
+      "n": 40,
+      "k": 19,
+      "acc": 0.475,
+      "lo": 0.32935229550181694,
+      "hi": 0.6250289314607027,
+      "chance": 0.5,
+      "flagged": false
+    },
+    "threshold_count": {
+      "n": 40,
+      "k": 7,
+      "acc": 0.175,
+      "lo": 0.08745302996883066,
+      "hi": 0.3195029205439244,
+      "chance": 0.1474512987012987,
+      "flagged": false
+    }
+  },
+  "per_type": {
+    "argmax": {
+      "raw": 223,
+      "verified": 127
+    },
+    "argmin": {
+      "raw": 223,
+      "verified": 141
+    },
+    "pairwise": {
+      "raw": 223,
+      "verified": 189
+    },
+    "difference": {
+      "raw": 222,
+      "verified": 216
+    },
+    "count_rose": {
+      "raw": 222,
+      "verified": 151
+    },
+    "biggest_change": {
+      "raw": 222,
+      "verified": 154
+    },
+    "threshold_count": {
+      "raw": 205,
+      "verified": 92
+    }
+  }
+}

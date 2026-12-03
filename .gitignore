@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.cache/
+data/images/
+data/*.csv
+!data/.gitkeep
+*.egg-info/
+.DS_Store
+results/audit/*.html

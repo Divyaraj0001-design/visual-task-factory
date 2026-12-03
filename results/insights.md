@@ -1,0 +1,10 @@
+- **gemini-flash** answered 96.8% of 220 verified tasks correctly (95% CI 93.6%-98.5%).
+- **groq-llama4-scout** answered 73.3% of 15 verified tasks correctly (95% CI 48.0%-89.1%).
+- **gemini-flash** drops from 100.0% on *easy* to 91.4% on *extreme* (-8.6 percentage points).
+- **groq-llama4-scout** drops from 100.0% on *easy* to 50.0% on *extreme* (-50.0 percentage points).
+- Hardest question type overall: **difference** (88.6%); easiest: **pairwise** (100.0%).
+- Controlled experiment, **truncated_axis**: pooled accuracy is 100.0% at `False` (n=15) vs 93.3% at `True` (n=15) - a 6.7 pp difference from changing only this knob (small n: see CIs in the table).
+- Controlled experiment, **rotation**: pooled accuracy is 100.0% at `0` (n=18) vs 94.1% at `45` (n=17) - a 5.9 pp difference from changing only this knob (small n: see CIs in the table).
+- Controlled experiment, **n_categories**: pooled accuracy is 94.7% at `4` (n=19) vs 88.9% at `7` (n=18) - a 5.8 pp difference from changing only this knob (small n: see CIs in the table).
+- Most common failure: **scale_misread** (50% of 18 classified errors).
+- Verification funnel: 1540 raw -> 1073 pass Gate 2 -> 1524 pass Gate 3 -> **1070 verified** tasks.
