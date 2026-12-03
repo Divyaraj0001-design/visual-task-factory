@@ -2,6 +2,12 @@
 
 **Innodata Frontier AI Hackathon 2026 - Track 2: Visual Task Factory**
 
+| | |
+|---|---|
+| **Live demo** | https://visual-task-factory-demo.onrender.com (free tier: first load after idle can take ~50 s) |
+| **Dataset** | https://huggingface.co/datasets/divyaraj01/visual-task-factory-mandi |
+| **Code** | https://github.com/Divyaraj0001-design/visual-task-factory |
+
 An automated pipeline that (1) generates synthetic grouped bar charts of Indian mandi crop
 prices (2025 vs 2026), (2) asks questions about them, (3) computes **verifiable reference
 answers by construction**, (4) filters tasks through three verification gates, and (5) evaluates
