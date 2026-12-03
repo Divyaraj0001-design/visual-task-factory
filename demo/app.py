@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import asyncio
 import tempfile
+import time
 from pathlib import Path
 
 import gradio as gr
@@ -77,9 +78,18 @@ async def _ask_all(s: Sample):
     return rows
 
 
+_ASKS: list[float] = []
+MAX_ASKS_PER_HOUR = 30  # public Space: protects the shared free Gemini quota
+
+
 def ask_models(state_json):
     if not state_json:
         return []
+    now = time.time()
+    _ASKS[:] = [t for t in _ASKS if now - t < 3600]
+    if len(_ASKS) >= MAX_ASKS_PER_HOUR:
+        return [["(demo quota reached, try again in a few minutes)", "", "", "", "-", ""]]
+    _ASKS.append(now)
     s = Sample.model_validate_json(state_json)
     rows = asyncio.run(_ask_all(s))
     return rows or [["(no API keys in .env)", "", "", "", "", s.answer]]
