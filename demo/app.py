@@ -6,6 +6,7 @@ the gate verdicts, and each model's answer next to the verified answer.
 from __future__ import annotations
 
 import asyncio
+import os
 import tempfile
 import time
 from pathlib import Path
@@ -128,4 +129,4 @@ with gr.Blocks(title="Visual Task Factory") as demo:
     ask.click(ask_models, [state], [table])
 
 if __name__ == "__main__":
-    demo.launch()
+    demo.launch(server_name="0.0.0.0", server_port=int(os.environ.get("PORT", 7860)))
