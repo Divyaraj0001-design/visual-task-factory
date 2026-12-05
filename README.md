@@ -41,6 +41,15 @@ nano .env                  # add GEMINI_KEY_1..5, GROQ_API_KEY, XAI_API_KEY for 
 ```
 Python 3.10+ (tested on 3.13). Model names live in `config.yaml` -> `eval.models` (change them there).
 
+## Run with Docker (reproducible)
+```bash
+docker build -t vtf .
+docker run --rm vtf                                  # tests + generate + Gate 2/3, no API keys needed
+docker run --rm --env-file .env vtf python -m eval.run_eval   # model evaluation (needs keys)
+docker run --rm -p 7860:7860 --env-file .env vtf python -m demo.app
+```
+Technical write-up, validation evidence and declared tools/models: `docs/TECHNICAL.md`.
+
 ## Run
 ```bash
 make test        # pytest: determinism, gates, CV accuracy, normalisation
