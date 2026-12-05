@@ -46,10 +46,10 @@ Presets: easy, medium, hard, extreme (`config.yaml`).
 - **gemini-flash** drops from 100.0% on *easy* to 91.4% on *extreme* (-8.6 percentage points).
 - **groq-llama4-scout** drops from 100.0% on *easy* to 50.0% on *extreme* (-50.0 percentage points).
 - Hardest question type overall: **difference** (88.6%); easiest: **pairwise** (100.0%).
-- Controlled experiment, **rotation**: accuracy (mean over models) is 100.0% at `0` but 80.0% at `45` - a 20.0 pp swing from changing only this knob.
-- Controlled experiment, **n_categories**: accuracy (mean over models) is 93.8% at `7` but 83.3% at `10` - a 10.4 pp swing from changing only this knob.
-- Controlled experiment, **grid**: accuracy (mean over models) is 100.0% at `none` but 91.7% at `dense` - a 8.3 pp swing from changing only this knob.
-- Most common failure: **scale_misread** (44% of 16 classified errors).
+- Controlled experiment, **truncated_axis**: pooled accuracy is 100.0% at `False` (n=15) vs 93.3% at `True` (n=15) - a 6.7 pp difference from changing only this knob (small n: see CIs in the table).
+- Controlled experiment, **rotation**: pooled accuracy is 100.0% at `0` (n=18) vs 94.1% at `45` (n=17) - a 5.9 pp difference from changing only this knob (small n: see CIs in the table).
+- Controlled experiment, **n_categories**: pooled accuracy is 94.7% at `4` (n=19) vs 88.9% at `7` (n=18) - a 5.8 pp difference from changing only this knob (small n: see CIs in the table).
+- Most common failure: **scale_misread** (50% of 18 classified errors).
 - Verification funnel: 1540 raw -> 1073 pass Gate 2 -> 1524 pass Gate 3 -> **1070 verified** tasks.
 <!-- END:insights -->
 
@@ -156,28 +156,30 @@ Presets: easy, medium, hard, extreme (`config.yaml`).
 <!-- BEGIN:controlled -->
 | knob | model | level | k | n | acc (95% CI) |
 |---|---|---|---|---|---|
-| n_categories | gemini-flash | 4 | 4 | 4 | 100.0% [51.0%, 100.0%] |
-| n_categories | gemini-flash | 7 | 7 | 8 | 87.5% [52.9%, 97.8%] |
-| n_categories | gemini-flash | 10 | 3 | 3 | 100.0% [43.8%, 100.0%] |
+| n_categories | gemini-flash | 4 | 16 | 16 | 100.0% [80.6%, 100.0%] |
+| n_categories | gemini-flash | 7 | 12 | 13 | 92.3% [66.7%, 98.6%] |
+| n_categories | gemini-flash | 10 | 10 | 10 | 100.0% [72.2%, 100.0%] |
 | n_categories | groq-llama4-scout | 4 | 2 | 3 | 66.7% [20.8%, 93.9%] |
-| n_categories | groq-llama4-scout | 7 | 3 | 3 | 100.0% [43.8%, 100.0%] |
+| n_categories | groq-llama4-scout | 7 | 4 | 5 | 80.0% [37.6%, 96.4%] |
 | n_categories | groq-llama4-scout | 10 | 2 | 3 | 66.7% [20.8%, 93.9%] |
-| show_labels | gemini-flash | False | 5 | 5 | 100.0% [56.6%, 100.0%] |
-| show_labels | gemini-flash | True | 3 | 3 | 100.0% [43.8%, 100.0%] |
-| truncated_axis | gemini-flash | False | 6 | 6 | 100.0% [61.0%, 100.0%] |
-| truncated_axis | gemini-flash | True | 4 | 4 | 100.0% [51.0%, 100.0%] |
-| tight_values | gemini-flash | False | 6 | 6 | 100.0% [61.0%, 100.0%] |
-| tight_values | gemini-flash | True | 2 | 2 | 100.0% [34.2%, 100.0%] |
-| legend_overlap | gemini-flash | False | 6 | 6 | 100.0% [61.0%, 100.0%] |
-| legend_overlap | gemini-flash | True | 2 | 2 | 100.0% [34.2%, 100.0%] |
+| show_labels | gemini-flash | False | 15 | 15 | 100.0% [79.6%, 100.0%] |
+| show_labels | gemini-flash | True | 15 | 15 | 100.0% [79.6%, 100.0%] |
+| truncated_axis | gemini-flash | False | 15 | 15 | 100.0% [79.6%, 100.0%] |
+| truncated_axis | gemini-flash | True | 14 | 15 | 93.3% [70.2%, 98.8%] |
+| tight_values | gemini-flash | False | 15 | 15 | 100.0% [79.6%, 100.0%] |
+| tight_values | gemini-flash | True | 13 | 13 | 100.0% [77.2%, 100.0%] |
+| legend_overlap | gemini-flash | False | 15 | 15 | 100.0% [79.6%, 100.0%] |
+| legend_overlap | gemini-flash | True | 13 | 13 | 100.0% [77.2%, 100.0%] |
 | legend_overlap | groq-llama4-scout | False | 6 | 6 | 100.0% [61.0%, 100.0%] |
 | legend_overlap | groq-llama4-scout | True | 2 | 2 | 100.0% [34.2%, 100.0%] |
-| rotation | gemini-flash | 0 | 4 | 4 | 100.0% [51.0%, 100.0%] |
-| rotation | gemini-flash | 45 | 4 | 5 | 80.0% [37.6%, 96.4%] |
-| rotation | gemini-flash | 90 | 3 | 3 | 100.0% [43.8%, 100.0%] |
-| grid | gemini-flash | dense | 6 | 6 | 100.0% [61.0%, 100.0%] |
-| grid | gemini-flash | none | 5 | 5 | 100.0% [56.6%, 100.0%] |
-| grid | gemini-flash | sparse | 8 | 8 | 100.0% [67.6%, 100.0%] |
+| rotation | gemini-flash | 0 | 15 | 15 | 100.0% [79.6%, 100.0%] |
+| rotation | gemini-flash | 45 | 14 | 15 | 93.3% [70.2%, 98.8%] |
+| rotation | gemini-flash | 90 | 15 | 15 | 100.0% [79.6%, 100.0%] |
+| rotation | groq-llama4-scout | 0 | 3 | 3 | 100.0% [43.8%, 100.0%] |
+| rotation | groq-llama4-scout | 45 | 2 | 2 | 100.0% [34.2%, 100.0%] |
+| grid | gemini-flash | dense | 16 | 16 | 100.0% [80.6%, 100.0%] |
+| grid | gemini-flash | none | 16 | 16 | 100.0% [80.6%, 100.0%] |
+| grid | gemini-flash | sparse | 15 | 15 | 100.0% [79.6%, 100.0%] |
 | grid | groq-llama4-scout | dense | 5 | 6 | 83.3% [43.6%, 97.0%] |
 | grid | groq-llama4-scout | none | 5 | 5 | 100.0% [56.6%, 100.0%] |
 | grid | groq-llama4-scout | sparse | 7 | 7 | 100.0% [64.6%, 100.0%] |
@@ -202,9 +204,9 @@ comparison, counting error, arithmetic slip, format error (+ other).
 |---|---|---|
 | gemini-flash | arithmetic_slip | 1 |
 | gemini-flash | counting_error | 4 |
-| gemini-flash | scale_misread | 4 |
+| gemini-flash | scale_misread | 5 |
 | groq-llama4-scout | counting_error | 2 |
-| groq-llama4-scout | scale_misread | 3 |
+| groq-llama4-scout | scale_misread | 4 |
 | groq-llama4-scout | series_confusion | 2 |
 <!-- END:failures -->
 Figures: `failure_taxonomy.png`, `failure_gallery.png`.
@@ -218,7 +220,7 @@ Figures: `failure_taxonomy.png`, `failure_gallery.png`.
 - Gate 3 calibrates on tick pixel positions recorded by the renderer; a fully detector-based tick
   finder would make it even more independent.
 - Gate 1 is run with one model; a leaky family could be missed by that model.
-- **Ceiling effect:** the main model scores ~97%, so failures are few (n=16 classified errors) and
+- **Ceiling effect:** the main model scores ~97%, so failures are few (n=18 classified errors) and
   the confidence intervals are wide. Controlled-experiment cells are small; treat single-knob swings
   as indicative until the full control set is run. The Groq pilot (15 verified tasks) is too small for
   conclusions.
